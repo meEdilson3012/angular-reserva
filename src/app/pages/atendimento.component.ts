@@ -28,6 +28,7 @@ import { environment } from '../../environments/environment';
   </div>
 
   <div class="cadeiras">
+  <p><b>Edilson</b> cadeiras</p>
     @for (c of cadeiras(); track c.numero) {
       <article class="cadeira" [class]="ocupante(c.numero) ? 'OCUPADA' : 'LIVRE'">
         <header><h3>Cadeira {{ c.numero }}</h3></header>
