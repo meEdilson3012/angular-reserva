@@ -1,4 +1,4 @@
-export const environment = { apiUrl: 'http://localhost:8080', atualizarPainelSeg: 15,
+export const environment = { apiUrl: 'https://api-reservas-1-zjal.onrender.com', atualizarPainelSeg: 15,
   painelSeg: 5,
   salao: {
     nome: 'Nome do salão',
