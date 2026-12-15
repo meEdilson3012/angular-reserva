@@ -12,7 +12,7 @@ import { environment } from '../../environments/environment';
   imports: [DatePipe],
   template: `
   <header class="topo">
-    <h1>Atendimento</h1>
+    <h1>nnnnAtendimento</h1>
     <span class="fraco">Atualizado às {{ atualizado() | date:'HH:mm:ss' }}</span>
   </header>
 
